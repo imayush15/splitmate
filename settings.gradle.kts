@@ -22,5 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Android(Learn"
+rootProject.name = "SplitMate"
 include(":app")
